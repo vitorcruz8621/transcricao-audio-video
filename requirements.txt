@@ -1,0 +1,7 @@
+openai-whisper==20231117
+torch
+torchaudio
+ffmpeg-python
+click
+tqdm
+pathlib

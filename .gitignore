@@ -1,0 +1,26 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Arquivos temporários e logs
+*.log
+*.tmp
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de configuração do editor
+.vscode/
+.idea/
+
+# Arquivos de áudio e transcrições (se forem grandes ou sensíveis)
+audios/
+transcricoes/
+
+# Arquivos de exemplo ou testes locais
+script_teste_alvo.txt
